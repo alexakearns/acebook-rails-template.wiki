@@ -23,7 +23,7 @@ Style/FrozenStringLiteralComment:
 The 'Style' refers to which general 'offence' rubocop is nagging us about
 The 'FrozenStringLiteralComment' refers to the specific violation
 ----------------------------------------------------
-* 
+
 
 ``` ruby
 AllCops:
