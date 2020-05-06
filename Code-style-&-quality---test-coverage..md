@@ -13,10 +13,12 @@ running this analyzes the codebase for RuboCop violations, writing the exclusion
 
 * Inspired by Scaffolint, we refined our rubocop's 'cop' criteria and were able to narrow the parameters that it uses for returning problems
 ^this was done by setting the 'Enabled' to FALSE :
-```Style/FrozenStringLiteralComment:
-  Enabled: false```
-...the 'Style' refers to which general 'offence' rubocop is nagging us about
-...the 
+```
+Style/FrozenStringLiteralComment:
+  Enabled: false
+```
+The 'Style' refers to which general 'offence' rubocop is nagging us about
+The 'FrozenStringLiteralComment' refers to the specific violation
 
 
 **References**
