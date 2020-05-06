@@ -6,8 +6,7 @@ First, we looked at the quality. When we began to research how we were going to 
 ```gem 'rubocop', require: false```
 
 * bundle exec rubocop --auto-gen-config
-------------------------------------------------
-running this analyzes the codebase for RuboCop violations, writing the exclusions into the .rubocop_todo.yml file before creating and updating the .rubocop.yml file with an import of the exclusions.
+(running this analyzes the codebase for RuboCop violations, writing the exclusions into the .rubocop_todo.yml file before creating and updating the .rubocop.yml file with an import of the exclusions.)
 
 * We ran rubocop and saw the results (110 problems)
 
