@@ -1,7 +1,7 @@
 Our task was to Add Test Coverage, Code Quality, and Code Style checks.
 
 
-# Code Style 
+# Code Style and quality
 ## rubocop 
 
 Problems: 
@@ -72,4 +72,23 @@ AllCops:
     - 'db/**/*'
     - 'script/**/*'
     - 'bin/**/*'
-```yml
+```
+
+
+## Code coverage
+**Gemfile**
+```ruby
+gem 'simplecov',  require: false
+```
+
+**spec/rails_helper**
+- At the of the rails_helper write:
+
+```ruby
+require 'simplecov'
+SimpleCov.start 'rails'
+```
+
+**git ignore** 
+- /coverage
+
