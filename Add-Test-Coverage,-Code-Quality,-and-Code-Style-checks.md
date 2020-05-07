@@ -128,7 +128,15 @@ As Rubocritic is presented visually and it provides a report it is easier to rea
 
 Also it seems that the gems **reek** and **flay** are providing a more in-depth look into code quality than rubocop. However this is not a conclusive comparison as would have to spend more time analysing rubocop and Rubocritics features. 
 
+-----------
+## Resources 
+[Three Awesome Libraries to Assess Code Quality in Ruby](https://www.fastruby.io/blog/ruby/quality/code-quality-ruby-gems.html)
 
+[rubocop github](https://github.com/rubocop-hq/rubocop)
+
+[simplecov github](https://github.com/ruby/simplecov)
+
+[rubocop website](https://docs.rubocop.org/en/stable/)
 
 
 
