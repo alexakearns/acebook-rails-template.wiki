@@ -92,3 +92,45 @@ SimpleCov.start 'rails'
 **git ignore** 
 - /coverage
 
+-----------
+Additional rubocop features 
+- Better formatting 
+`$ rubocop --format simple test.rb`
+
+- Auto-correct - all offences safe to fix
+`$ rubocop --safe-auto-correct`
+
+- Autocorrect -formatting 
+`$ rubocop -x`
+
+[Basic usage](https://docs.rubocop.org/en/latest/basic_usage/)
+-------------
+# code quality 
+
+Rubocop does analyse code quality with its Metrics Cop and naming cop but we wanted to explore another tool, so we installed rubyCritic. 
+
+- RubyCritic is a gem that uses static analysis gems such as Reek, Flay, and Flog to provide a quality report of your Ruby code.
+
+- reek - Reek is a tool that examines Ruby classes, modules and methods and reports any Code Smells it finds.
+- flay - Flay analyzes code for structural similarities. Differences in literal values, variable, class, method names, whitespace, programming style, braces vs do/end, etc are all ignored
+- flog -  Flog reports the most tortured code in an easy to read pain report. The higher the score, the more pain the code is in.
+
+ Rubycritc provides a quick overview of the project you're analyzing and presents it visually so it is easy to understand 
+**Quality Report includes:**
+* Score: A generic number representing overall quality of the analysed code
+* Churn: Number of times a file was changed
+* Complexity: Amount of pain in your code
+* Rating: The grade assigned to a file
+
+[rubycritic github](https://github.com/whitesmith/rubycritic/blob/master/docs/core-metrics.md)
+
+As Rubocritic is presented visually and it provides a report it is easier to read than rubocop. 
+
+Also it seems that the gems **reek** and **flay** are providing a more in-depth look into code quality than rubocop. However this is not a conclusive comparison as would have to spend more time analysing rubocop and Rubocritics features. 
+
+
+
+
+
+
+
