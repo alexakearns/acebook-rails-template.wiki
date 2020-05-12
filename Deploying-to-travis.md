@@ -1,6 +1,6 @@
 To deploy on travis we added:
 
-config/application.rb
+In config/application.rb
 ```
 require 'uri'
 ```
@@ -40,3 +40,14 @@ It may prompt you to do the command
 travis login --pro
 ```
 Which allows you to connect to your github account.
+
+You may also need to;
+
+```
+brew install travis
+```
+
+##Useful links
+Links for setup and bug fixing.
+- https://medium.com/@felipeluizsoares/automatically-deploy-with-travis-ci-and-heroku-ddba1361647f
+- https://stackoverflow.com/questions/51925918/issues-with-deploying-to-heroku-via-travis-ci
