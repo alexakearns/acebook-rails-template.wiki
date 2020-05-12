@@ -47,7 +47,7 @@ You may also need to;
 brew install travis
 ```
 
-##Useful links
-Links for setup and bug fixing.
+
+**Useful links for setup and bug fixing.**
 - https://medium.com/@felipeluizsoares/automatically-deploy-with-travis-ci-and-heroku-ddba1361647f
 - https://stackoverflow.com/questions/51925918/issues-with-deploying-to-heroku-via-travis-ci
