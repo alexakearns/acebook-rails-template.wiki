@@ -1,0 +1,1 @@
+USER STORY: As a user,  So that I can see all my friends posts in one place, I would like to click on a friends user handle and be directed to their wall 
