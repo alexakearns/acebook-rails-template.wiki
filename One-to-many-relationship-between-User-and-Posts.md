@@ -26,7 +26,8 @@ belongs_to :user
 
 and that's pretty much it. Doing this sets up a whole load of automatic stuff that makes it easier to work with the database. For example:
 - to access all posts made by a specific user `user.posts`
-- to create a post for a specific user `user.posts.create()
+- to create a post for a specific user `user.posts.create()`
+- to get the user for a specific post `post.user`
 [This link](https://guides.rubyonrails.org/association_basics.html), particularly section 4, details some of the cool stuff setting different relationships up allows you to do.
 
 If you already have code that's creating posts, introducing this link will break it in lots of places, as the database will not allow you to create a post without explicitly linking it to an existing user.
